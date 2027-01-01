@@ -12,7 +12,7 @@ Maybe it's temporary or maybe it's not. :laughing:
 * 4
 * 5
 
-1. foo
+1. [foo](tests/foo) (relative link)
 1. bar
 1. baz
 1. qux
